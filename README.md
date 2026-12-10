@@ -1,95 +1,99 @@
-# ⚽ Silas Ferreira Tomé
+# ⚽ SILAS FERREIRA TOMÉ
+### `MSc in High Performance Training (FMH-ULisboa)` · `Sports Scientist & Performance Data Analyst`
 
-`MSc in High Performance Training (FMH-ULisboa) · Football Coach & Performance Data Analyst`
-
-**From professional/academy football pitches and exercise physiology to applied sports data analytics.**  
-Holding an **MSc in High Performance Training from FMH-ULisboa** alongside hands-on experience as a football coach and former player across Portugal and Brazil, I bridge the communication gap between coaching staffs and data teams.
-
-I don't look at metrics in isolation—I translate **external/internal load (GNSS/IMU)**, **neuromuscular readiness**, and **match-day dynamics** into actionable decisions for weekly microcycle periodization and injury risk mitigation.
-
-- 🎓 **Academic Grounding:** MSc in High Performance Training (`FMH-ULisboa`) & BSc in Physical Education.
-- 🏟️ **Pitch & Coaching Background:** Coaching & technical staff experience in Portuguese football (`Académica OAF`, `CF Os Belenenses`, `Amora FC`) and competitive playing career across 9 clubs.
-- 🔬 **Research & Applied Analytics:** Processed and modeled `1,299+` 10 Hz Catapult GNSS/IMU sessions using continuous `EWMA`, repeated-measures correlation (`rmcorr`), and `K-Means` clustering.
+> **Translating pitch reality, exercise physiology, and longitudinal tracking data into competitive advantage.**  
+> Former academy & senior football player (**Cruzeiro EC**, **Sporting CP**) and licensed coach (**Académica OAF**, **CF Os Belenenses**, **Amora FC**) with an **MSc in High Performance Training from FMH-ULisboa** and **675+ hours of specialized engineering in Python, SQL, and Data Analytics**. I bridge the gap between coaching staffs and data science departments—turning raw `GNSS/IMU` and physiological metrics into clear microcycle and Return-to-Play decisions.
 
 <p align="left">
-  <a href="https://github.com/silastome?tab=followers">
-    <img src="https://img.shields.io/github/followers/silastome?label=FOLLOWERS&style=for-the-badge&color=1f6feb&labelColor=0d1117" alt="Followers" />
-  </a>
-  <a href="https://github.com/silastome?tab=repositories">
-    <img src="https://img.shields.io/github/stars/silastome?label=STARS&style=for-the-badge&color=238636&labelColor=0d1117" alt="Stars" />
-  </a>
   <a href="https://www.linkedin.com/in/silastome/" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:silastome@edu.ulisboa.pt">
-    <img src="https://img.shields.io/badge/EMAIL-2ea043?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:silas.tome@hotmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-1F6FEB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/silastome?tab=repositories">
-    <img src="https://img.shields.io/badge/REPOSITORIES-8957e5?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+    <img src="https://img.shields.io/badge/PORTFOLIO_%26_REPOS-238636?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
+  <img src="https://img.shields.io/badge/LOCATION-Lisbon%2C_Portugal-30363D?style=for-the-badge" alt="Location" />
+  <img src="https://img.shields.io/badge/LANGUAGES-PT_(Native)_%7C_EN_(C1)_%7C_ES_(C1)-30363D?style=for-the-badge" alt="Languages" />
 </p>
 
 ---
 
-### 🧠 Domain Expertise & Technical Stack
+### 📊 Performance & Analytics Profile Matrix
 
 <table>
   <tr>
-    <td valign="top" width="50%">
-      <strong>⚽ Sports Science & High Performance</strong><br/><br/>
-      • External Load Monitoring (<code>10 Hz GNSS / Catapult</code>)<br/>
-      • Internal Load & Wellness (<code>sRPE</code>, <code>ACWR</code>, <code>EWMA 7:28</code>)<br/>
-      • Neuromuscular & RTP Gating (<code>NordBord</code>, <code>ForceDecks</code>)<br/>
-      • Tactical Periodization & Microcycle Profiling (<code>MD-4</code> to <code>MD+1</code>)<br/>
-      • Match Analysis & Player Scouting Metrics
+    <td width="34%" valign="top">
+      <strong>🧬 Domain Profile (92 OVR)</strong><br/><br/>
+      <code>[94]</code> <strong>GNSS / External Load</strong><br/>
+      <code>[93]</code> <strong>Exercise Physiology</strong><br/>
+      <code>[92]</code> <strong>Return-to-Play (RTP)</strong><br/>
+      <code>[91]</code> <strong>Python & SQL ETL</strong><br/>
+      <code>[90]</code> <strong>Tactical & Match Analysis</strong><br/>
+      <code>[95]</code> <strong>LTAD & Periodization</strong>
     </td>
-    <td valign="top" width="50%">
-      <strong>💻 Data Analytics & Engineering</strong><br/><br/>
-      • <strong>Data Science & Stats:</strong> <code>Python</code> (Pandas, NumPy, SciPy), <code>R</code><br/>
-      • <strong>Databases & Querying:</strong> <code>SQL</code> (PostgreSQL / Relational Modeling)<br/>
-      • <strong>BI & Visualization:</strong> <code>Matplotlib</code>, <code>Power BI</code>, <code>Advanced Excel</code><br/>
-      • <strong>Systems & Low-Level:</strong> <code>C</code> (Physiological Simulation), <code>HTML5/CSS3</code><br/>
-      • <strong>Workflow:</strong> <code>Git</code>, <code>GitHub</code>, <code>VS Code</code>
+    <td width="33%" valign="top">
+      <strong>⚽ High Performance & Pitch</strong><br/><br/>
+      • <strong>Tracking & Load:</strong> 10 Hz GNSS/GPS, <code>ACWR</code>, <code>EWMA</code>, <code>sRPE</code>, High-Speed Running & Sprint Exposure<br/>
+      • <strong>Methodology:</strong> Tactical Periodization, <code>LTAD</code>, Non-Linear Pedagogy<br/>
+      • <strong>Clinical & Integrity:</strong> Biomechanical Assessment, <code>WADA</code> Anti-Doping Certified, Adapted Sports (<code>APCAS</code> / <code>CAR Jamor</code>)
+    </td>
+    <td width="33%" valign="top">
+      <strong>💻 Data & Software Engineering</strong><br/><br/>
+      • <strong>Languages:</strong> <code>Python</code> (Pandas, NumPy, SciPy), <code>SQL</code>, <code>R</code>, <code>C/C++</code><br/>
+      • <strong>Data Workflows:</strong> Automated ETL Pipelines, EDA, Data Cleaning, Relational Modeling (<code>18/20</code> ISEL/ULisboa)<br/>
+      • <strong>BI & Agile:</strong> <code>Matplotlib</code>, <code>Power BI</code>, <code>Scrum</code>, <code>Kanban</code>, <code>Git</code>
     </td>
   </tr>
 </table>
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="38" alt="Python" title="Python" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="38" alt="Pandas" title="Pandas" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="38" alt="NumPy" title="NumPy" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="38" alt="Matplotlib" title="Matplotlib" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="38" alt="PostgreSQL / SQL" title="PostgreSQL / SQL" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" height="38" alt="R" title="R" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="38" alt="C" title="C" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="38" alt="Git" title="Git" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="38" alt="GitHub" title="GitHub" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="38" alt="VS Code" title="VS Code" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="38" alt="HTML5" title="HTML5" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="38" alt="CSS3" title="CSS3" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36" alt="Python" title="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="36" alt="Pandas" title="Pandas" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="36" alt="NumPy" title="NumPy" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="36" alt="Matplotlib" title="Matplotlib" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="36" alt="SQL / PostgreSQL" title="SQL / PostgreSQL" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" height="36" alt="R" title="R" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="36" alt="C" title="C" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="36" alt="C++" title="C++" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36" alt="Git" title="Git" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="36" alt="GitHub" title="GitHub" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="36" alt="VS Code" title="VS Code" />
 </p>
 
 ---
 
-### 🚀 Featured Projects
+### 🔬 Applied Case Studies & Technical Repositories
 
-<p align="left">
-  <a href="https://github.com/silastome/gps-load-monitoring">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=silastome&repo=gps-load-monitoring&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff" alt="GPS Load Monitoring" />
-  </a>
-  <a href="https://github.com/silastome/projeto-final-c">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=silastome&repo=projeto-final-c&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff" alt="Muscle Contraction Simulator in C" />
-  </a>
-</p>
-
-- **📡 `gps-load-monitoring`:** Reproducible Python ETL & analytics pipeline for external load (`GNSS/GPS`) tracking, high-speed running exposure, acceleration/deceleration profiles, and weekly fatigue monitoring.
-- **🧬 `projeto-final-c` (Muscle Contraction Simulator in C):** Interactive terminal simulation built in `C` (`ncurses`) modeling excitation-contraction coupling, ATP turnover, sarcomere cross-bridge cycling, $Ca^{2+}$/$K^{+}$ ion transport, and metabolic acidosis.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📡 <a href="https://github.com/silastome/gps-load-monitoring">GNSS External Load & ACWR Analytics Pipeline</a></h4>
+      <strong>Context:</strong> Portuguese Senior Men's Football (<strong>Liga 3</strong> · MSc Thesis Research)<br/><br/>
+      • Engineered reproducible <code>Python</code> ETL pipelines to ingest, clean, and structure longitudinal <code>GNSS/GPS</code> match and training datasets.<br/>
+      • Modeled total distance, high-intensity running, sprint thresholds, and acceleration/deceleration densities across competitive microcycles.<br/>
+      • Automated <code>ACWR</code> and fatigue risk dashboards to support coaching staff load management decisions.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧬 <a href="https://github.com/silastome/projeto-final-c">Skeletal Muscle Contraction Simulator in C</a></h4>
+      <strong>Context:</strong> Low-Level Systems & Exercise Physiology Modeling (<code>C</code> / <code>ncurses</code>)<br/><br/>
+      • Built an interactive real-time physiological simulation engine in <code>C</code> modeling excitation-contraction coupling and sarcomere cross-bridge cycling.<br/>
+      • Implemented dynamic differential states for <code>ATP</code> turnover, intracellular <code>Ca²⁺</code> / <code>K⁺</code> membrane transport, pH buffering, and lactate-induced metabolic acidosis.
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 📊 GitHub Analytics
+### 🏟️ Career, Research & Academic Credentials
 
-<p align="left">
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=silastome&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=silastome&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
-</p>
+| Period | Role / Qualification | Institution / Club | Focus & Impact |
+| :--- | :--- | :--- | :--- |
+| **2025–Present** | **External Load Analyst & MSc Researcher** | **Liga 3** · **FMH-ULisboa** | Longitudinal GNSS/GPS workload monitoring & MSc in High Performance Training (`2026`, IPDJ/PNFT accredited). |
+| **2026–Present** | **Head Coach & Technical Coordinator** | **Amora Futebol Clube** | Annual pedagogical planning based on `LTAD` and Non-Linear Pedagogy in youth development. |
+| **2025–2026** | **Data Analytics & Python Specialization** | **IEFP** · **ISEL / ULisboa** | `675h+` in Python (`350h`), Data Analytics (`300h`), C/C++, EDA, and Relational Databases (`18/20`). |
+| **2023–2024** | **Postgraduate in Startup Management** | **Universitat de València** | `15 ECTS (375h)` in Strategic Management, `Scrum`, `Kanban`, `Lean Startup`, and Financial Validation. |
+| **2017–2023** | **Sports Scientist & Biomechanics Specialist** | **APCAS** · **Sheraton Cascais** · **Viva Gym** | Adapted sports prescription, motor evaluation, injury prevention, and strength conditioning. |
+| **2016–2020** | **Youth Coach & Technical Assistant** | **CF "Os Belenenses"** · **Académica OAF** | Youth squad coordination (`2018–2020`), tactical analysis, and exchange at **FCDEF-UC** (`2016`). |
+| **Youth–2015** | **Competitive Football Player** | **Cruzeiro EC** · **Sporting CP** · **FC Betinense** | 9 clubs across Brazil & Portugal; Top Scorer AEFEMG (`2005`); **CBF Camp**, **Dana Cup**, **Gothia Cup**. |
