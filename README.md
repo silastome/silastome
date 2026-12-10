@@ -1,8 +1,17 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=170&section=header&text=Silas%20Ferreira%20Tom%C3%A9&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=MSc%20in%20High%20Performance%20Training%20(FMH-ULisboa)%20%7C%20Football%20Coach%20%26%20Performance%20Data%20Analyst&descAlignY=62&descSize=15" alt="Silas Ferreira Tomé Banner" />
-</p>
+# ⚽ Silas Ferreira Tomé
 
-<p align="center">
+`MSc in High Performance Training (FMH-ULisboa) · Football Coach & Performance Data Analyst`
+
+**From professional/academy football pitches and exercise physiology to applied sports data analytics.**  
+Holding an **MSc in High Performance Training from FMH-ULisboa** alongside hands-on experience as a football coach and former player across Portugal and Brazil, I bridge the communication gap between coaching staffs and data teams.
+
+I don't look at metrics in isolation—I translate **external/internal load (GNSS/IMU)**, **neuromuscular readiness**, and **match-day dynamics** into actionable decisions for weekly microcycle periodization and injury risk mitigation.
+
+- 🎓 **Academic Grounding:** MSc in High Performance Training (`FMH-ULisboa`) & BSc in Physical Education.
+- 🏟️ **Pitch & Coaching Background:** Coaching & technical staff experience in Portuguese football (`Académica OAF`, `CF Os Belenenses`, `Amora FC`) and competitive playing career across 9 clubs.
+- 🔬 **Research & Applied Analytics:** Processed and modeled `1,299+` 10 Hz Catapult GNSS/IMU sessions using continuous `EWMA`, repeated-measures correlation (`rmcorr`), and `K-Means` clustering.
+
+<p align="left">
   <a href="https://github.com/silastome?tab=followers">
     <img src="https://img.shields.io/github/followers/silastome?label=FOLLOWERS&style=for-the-badge&color=1f6feb&labelColor=0d1117" alt="Followers" />
   </a>
@@ -19,19 +28,6 @@
     <img src="https://img.shields.io/badge/REPOSITORIES-8957e5?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
 </p>
-
----
-
-### 🎯 Bridging the Pitch & Data Science
-
-**From professional/academy football pitches and exercise physiology to applied sports data analytics.**  
-Holding an **MSc in High Performance Training from FMH-ULisboa** alongside hands-on experience as a football coach and former player across Portugal and Brazil, I bridge the communication gap between coaching staffs and data teams.
-
-I don't look at metrics in isolation—I translate **external/internal load (GNSS/IMU)**, **neuromuscular readiness**, and **match-day dynamics** into actionable decisions for weekly microcycle periodization and injury risk mitigation.
-
-- 🎓 **Academic Grounding:** MSc in High Performance Training (`FMH-ULisboa`) & BSc in Physical Education.
-- 🏟️ **Pitch & Coaching Background:** Coaching & technical staff experience in Portuguese football (`Académica OAF`, `CF Os Belenenses`, `Amora FC`) and competitive playing career across 9 clubs.
-- 🔬 **Research & Applied Analytics:** Processed and modeled `1,299+` 10 Hz Catapult GNSS/IMU sessions using continuous `EWMA`, repeated-measures correlation (`rmcorr`), and `K-Means` clustering.
 
 ---
 
@@ -58,7 +54,7 @@ I don't look at metrics in isolation—I translate **external/internal load (GNS
   </tr>
 </table>
 
-<p align="center">
+<p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="38" alt="Python" title="Python" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="38" alt="Pandas" title="Pandas" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="38" alt="NumPy" title="NumPy" />&nbsp;&nbsp;
@@ -77,7 +73,7 @@ I don't look at metrics in isolation—I translate **external/internal load (GNS
 
 ### 🚀 Featured Projects
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/silastome/gps-load-monitoring">
     <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=silastome&repo=gps-load-monitoring&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff" alt="GPS Load Monitoring" />
   </a>
@@ -93,7 +89,7 @@ I don't look at metrics in isolation—I translate **external/internal load (GNS
 
 ### 📊 GitHub Analytics
 
-<p align="center">
+<p align="left">
   <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=silastome&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=silastome&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
 </p>
